@@ -1,0 +1,6 @@
+EDA Insights report
+===================
+Rows: 607
+Columns: 12
+Missing values handled
+Duplicate removed
